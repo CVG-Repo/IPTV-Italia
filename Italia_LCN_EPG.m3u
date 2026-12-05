@@ -148,7 +148,7 @@ https://5f22d76e220e1.streamlock.net/primantenna14/primantenna14/playlist.m3u8
 #EXTINF:-1 tvg-name="Italia 8 Prestige" tvg-logo="https://i.imgur.com/uDxWI4a.png" tvg-chno="80" tvg-country="IT" group-title="Locali Liguria",Italia 8 Prestige
 https://5f22d76e220e1.streamlock.net/italia8prestige/italia8prestige/playlist.m3u8
 #EXTINF:-1 tvg-name="Telereporter" tvg-logo="https://i.imgur.com/WIo6SPc.png" tvg-chno="82" tvg-country="IT" group-title="Locali Liguria",Telereporter
-https://5f22d76e220e1.streamlock.net/telereporter/telereporter/playlist.m3u8
+https://64b16f23efbee.streamlock.net/telereporter/telereporter/chunklist_w1524760467.m3u8
 #EXTINF:-1 tvg-name="Rete 7 HD Tv" tvg-logo="https://i.imgur.com/lUTxfoh.png" tvg-chno="83" tvg-country="IT" group-title="Locali Liguria",Rete 7 HD Tv
 https://stream.ets-sistemi.it:2020/hls/rete7-live/rete7-live.m3u8
 #EXTINF:-1 tvg-name="Tele Radio Pace 2" tvg-logo="https://i.imgur.com/U4E3eEr.png" tvg-chno="85" tvg-country="IT" group-title="Locali Liguria",Tele Radio Pace 2
@@ -158,7 +158,7 @@ https://raievent10-elem-live.akamaized.net/hls/live/619189/raievent10/raievent10
 #EXTINF:-1 tvg-name="Gold Tv" tvg-logo="https://i.imgur.com/3rVi4kD.png" tvg-id="GoldTV.it" tvg-chno="128" tvg-country="IT" group-title="Altro",Gold Tv
 https://5f11919dca3bd.streamlock.net/goldtv/goldtv/playlist.m3u8
 #EXTINF:-1 tvg-name="Telecampione" tvg-logo="https://i.imgur.com/LhjwmME.png" tvg-chno="138" vg-country="IT" group-title="Altro",Telecampione
-https://5f22d76e220e1.streamlock.net/telecampione/telecampione/playlist.m3u8
+https://64b16f23efbee.streamlock.net/telecampione/telecampione/chunklist_w681820020.m3u8
 #EXTINF:-1 tvg-name="Padre Pio Tv" tvg-logo="https://i.imgur.com/7ajxEPH.png" tvg-chno="145" tvg-country="IT" group-title="Altro",Padre Pio Tv
 https://600f07e114306.streamlock.net/PadrePioTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-name="Fascino Tv" tvg-logo="https://i.imgur.com/4XYYY5B.png" tvg-chno="147" tvg-country="IT" group-title="Altro",Fascino Tv
@@ -181,6 +181,8 @@ https://router.xdevel.com/video1s975363-1596/stream/playlist.m3u8
 https://c65b9e710bde44819015af98e72cd7ab.msvdn.net/live/S93572876/aILSQPYFY3pF/playlist.m3u
 #EXTINF:-1 tvg-name="Iunior TV" tvg-chno="237" tvg-country="IT" group-title="Altro",Iunior TV
 https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/playlist.m3u8
+#EXTINF:-1 tvg-name="SuperSix" tvg-chno="238" tvg-country="IT" group-title="Altro",SuperSix Lombardia
+https://5db313b643fd8.streamlock.net/SUPERSIXLombardia/SUPERSIXLombardia/playlist.m3u8
 #EXTINF:-1 tvg-name="Maria Vision" tvg-logo="https://i.imgur.com/fdx5YXi.png" tvg-chno="255" tvg-country="IT" group-title="Italy",Maria Vision
 https://1601580044.rsc.cdn77.org/live/_jcn_/amls:CHANNEL_2/playlist.m3u8
 #EXTINF:-1 tvg-name="Gambero Rosso" tvg-logo="https://i.imgur.com/RApMW5x.png" tvg-id="GamberoRosso.it" tvg-chno="257" tvg-country="IT" group-title="Altro",Gambero Rosso
@@ -199,8 +201,34 @@ https://streamcdnr11-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/u
 http://88.212.7.14/live/esp1_hun/index.m3u8
 #EXTINF:-1 tvg-name="EuroSport 2" tvg-logo="" tvg-id="EuroSport.it" tvg-chno="802" tvg-country="IT" group-title="Sky",EuroSport 2
 http://88.212.7.14/live/esp2_hun/index.m3u8
+#EXTINF:-1 tvg-name="RSI LA1" tvg-logo="" tvg-id="RSILA1.ch" tvg-chno="803" tvg-country="CH" group-title="Svizzera",RSI LA 1
+http://102.129.186.182:81/rsi1/index.m3u8
+#EXTINF:-1 tvg-name="RSI LA2" tvg-logo="" tvg-id="RSILA2.ch" tvg-chno="804" tvg-country="CH" group-title="Svizzera",RSI LA 2
+http://102.129.186.182:81/rsi2/index.m3u8
 #EXTINF:-1 tvg-name="Class Moda TV" tvg-logo="https://i.imgur.com/RApMW5x.png" tvg-id="ClassModaTV.it" tvg-chno="883" tvg-country="IT" group-title="Altro",Class Moda TV
 https://de7w7o1fgdvs4.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-98ub43liqixi4/1ad4e3c8-759f-42eb-8a3b-097eb68c7fd8/0.m3u8
+#EXTINF:-1 tvg-logo="https://www.davidefulgione.com/uploads/community/logo/u1_3dd32eceda7a.jpg" group-title="Chili",Chili Tv Alta Tensione
+https://chili-chili-alta-tensione-1-it.xiaomi.wurl.tv/4300.m3u8
+#EXTINF:-1 tvg-logo="https://www.davidefulgione.com/uploads/community/logo/u1_678fc0c856ed.jpg" group-title="Chili",Chili Tv Smile
+https://chili-chilibuonumore-1-it.xiaomi.wurl.tv/4300.m3u8
+#EXTINF:-1 tvg-logo="https://www.davidefulgione.com/uploads/community/logo/u1_467dc10531d4.jpg" group-title="Chili",Chili Tv Indimenticabili
+https://chili-chiliindimenticabili-1-it.xiaomi.wurl.tv/4300.m3u8
+#EXTINF:-1 tvg-logo="https://www.davidefulgione.com/uploads/community/logo/u1_e190adb98260.jpg" group-title="Chili",Chili Tv Velvet
+https://chili-chilivelvet-1-it.xiaomi.wurl.tv/4300.m3u8
+#EXTINF:-1 tvg-logo="https://www.davidefulgione.com/uploads/community/logo/u1_68cedc6998fa.jpg" group-title="Nexostudio",Nexostudio thriller
+https://amg02512-nexodigital-amg02512c2-samsung-it-765.playouts.now.amagi.tv/playlist/amg02512-nexodigital-levitedeglialtri-samsungit/playlist.m3u8
+#EXTINF:-1 tvg-id="65f865a62873090008d06382" tvg-logo="https://www.davidefulgione.com/uploads/community/logo/u1_9a16246ee1b2.jpg" group-title="Nexostudio",Nexostudio Duri a Morire
+https://amg02512-amg02512c5-samsung-it-2560.playouts.now.amagi.tv/playlist/amg02512-nexodigital-duriamorire-samsungit/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.davidefulgione.com/uploads/community/logo/u1_2bff808b4273.jpg" group-title="Nexostudio",Cine Malizia
+https://amg02512-amg02512c6-samsung-it-5137.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.davidefulgione.com/uploads/community/logo/u1_8e98fd7324af.jpg" group-title="Nexostudio",Cine Paura
+https://amg02512-amg02512c7-samsung-it-5138.playouts.now.amagi.tv/playlist/amg02512-nexodigital-comedytime-samsungit/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.davidefulgione.com/uploads/community/logo/u1_9f926e09b194.jpg" group-title="Nexostudio",I Misteri della Fede
+https://nexoapp.d-dr.com/api/live/misteri-fede/live.m3u8
+#EXTINF:-1 tvg-logo="https://www.davidefulgione.com/uploads/community/logo/u1_b6ddca234569.jpg" group-title="Nexostudio",Opera Legend
+https://nexoapp.d-dr.com/api/live/opera-legends/live.m3u8
+#EXTINF:-1 tvg-logo="https://www.davidefulgione.com/uploads/community/logo/u1_be2a67f1ee7a.jpg" group-title="Nexostudio",Grande Arte
+https://nexoapp.d-dr.com/api/live/la-grande-arte/live.m3u8
 #EXTINF:-1 tvg-id="PlutoTvSerie.it" tvg-chno="901" tvg-country="IT" group-title="PlutoTv",PLUTO TV SERIE
 https://jmp2.uk/plu-60b9ff2722bfa400072676ef.m3u8
 #EXTINF:-1 tvg-id="PlutoTvSerie.it Sci-fi" tvg-chno="902" tvg-country="IT" group-title="PlutoTv",PLUTO TV SERIE SCI-FI
@@ -253,22 +281,5 @@ https://3e0f2491d8634a58967529df3f424c0d.mediatailor.eu-west-1.amazonaws.com/v1/
 https://sci-fi-rakuten-tv-it.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6430/master.m3u8
 #EXTINF:-1 tvg-id="RakutenTVTopMovies.es@Italy" tvg-chno="926" tvg-country="IT" group-title="Rakuten",Rakuten TV Top Movies Italy
 https://d4a4999341764c67a67e9ec9eb3790ab.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5984/master.m3u8
-#EXTINF:-1 tvg-id="SkyCinemaUno.it@SD" tvg-chno="927" tvg-country="IT" group-title="Sky",Sky Cinema Uno
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://109.169.87.42:8080/stream/2/index.m3u8
-#EXTINF:-1 tvg-id="SkyCinemaDue.it@SD" tvg-chno="928" tvg-country="IT" group-title="Sky",Sky Cinema Due
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://109.169.87.42:8080/stream/10/index.m3u8
-#EXTINF:-1 tvg-id="SkyCinemaCollection.it@SD" tvg-chno="929" tvg-country="IT" group-title="Sky",Sky Cinema Collection
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://109.169.87.42:8080/stream/18/index.m3u8
-#EXTINF:-1 tvg-id="SkyCinemaFamily.it@SD" tvg-chno="930" tvg-country="IT" group-title="Sky",Sky Cinema Family
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://109.169.87.42:8080/stream/22/index.m3u8
-#EXTINF:-1 tvg-id="SkyCinemaAction.it@SD" tvg-chno="931" tvg-country="IT" group-title="Sky",Sky Cinema Action
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://109.169.87.42:8080/stream/26/index.m3u8
-#EXTINF:-1 tvg-id="SkyCinemaSuspense.it@SD" tvg-chno="932" tvg-country="IT" group-title="Sky",Sky Cinema Suspense
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://109.169.87.42:8080/stream/30/index.m3u8
+
 
